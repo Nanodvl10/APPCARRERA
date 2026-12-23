@@ -74,6 +74,7 @@ window.registerRace({
  kind:"Trail",
  terrainNote:"Tu terreno: la bajada larga (km 8-12) y la bajada final (km 14-16) son tu arma. Penaliza la subida sostenida del principio y el muro del km 13 &mdash; justo lo que entrenas.",
  jumps:[["Salida",0],["Techo km7",7.0],["Bajada",8.5],["Muro km13",12.9],["Meta",15.45]],
+ marca:{tiempo:"1:33:37",puesto:"4º",km:"15,5",notas:""},
  profile:profile, track:track, splits:splits,
  days:days, zones:zones, segs:segs, warns:warns,
  raceDay:{ pre:pre, dur:dur, post:post,
