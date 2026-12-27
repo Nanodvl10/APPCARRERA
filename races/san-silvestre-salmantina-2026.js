@@ -1,4 +1,4 @@
-// San Silvestre Salmantina · domingo 27 dic 2026 · 12:00 (carrera D, 9.700 m). Horario y recorrido oficiales de la 42ª edición.
+// San Silvestre Salmantina · domingo 27 dic 2026 · 12:00 (9.700 m). Carrera ya corrida: trae su resultado y los parciales del reloj.
 (function(){
 var W=["04:50 Café","Café con leche.",["hc"]];
 var T=["12:00 Almuerzo","Bocadillo de pan con jamón cocido o pavo y queso + yogur griego + manzana.",["hc","pr","fi"]];
@@ -37,18 +37,22 @@ var days=[
  {d:27,m:"dom",ent:"SAN SILVESTRE SALMANTINA · 12:00",type:"carrera",race:1}
 ];
 var zones=[
- ["1","Salida y tapón","3:50-3:52","Hay mucha gente: no hagas eses ni gastes en adelantar. Como mucho 3:52.","hold"],
- ["2-7","Crucero","3:45-3:48","Tu ritmo. Relajado y con cadencia alta. En las cuestas del casco histórico manda el esfuerzo, no el reloj.","steady"],
- ["8-9","Apretar hasta meta","3:40-3:44","Desde el km 8 vacía lo que quede. Los últimos 300 m, a tope.","send"]
+ ["1","Real","3:52","Salida justo al ritmo del plan, sin dejarte llevar por la masa.","hold"],
+ ["2","Real","3:56","El km más lento: atasco de gente y primeras cuestas del casco histórico.","hold"],
+ ["3","Real","3:43","Te colocas a tu ritmo de crucero.","steady"],
+ ["4","Real","3:45","Crucero clavado.","steady"],
+ ["5","Real","3:49","Pequeño bajón (cuestas y piedra).","steady"],
+ ["6","Real","3:43","Vuelves a tu ritmo.","steady"],
+ ["7","Real","3:38","El km más rápido antes del final.","send"],
+ ["8","Real","3:47","Aquí tocaba apretar y aflojaste: el km mental.","steady"],
+ ["9","Real","3:43","Recuperas el ritmo.","send"],
+ ["10","Final","3:27","Últimos 570 m del reloj a 3:27: te sobraba gasolina.","send"]
 ];
-var segs=[[1,'hold'],[6,'steady'],[2.7,'send']];
+var segs=[[2,'hold'],[4,'steady'],[1,'send'],[1,'steady'],[1.7,'send']];
 var warns=[
- "Tu carrera sale a las 12:00. A las 11:00, 11:20 y 11:40 salen las de los niños: no te confundas de hora.",
- "Salir rápido (tu vicio): en la 10K de la Guardia Civil saliste a 3:33 y lo pagaste del km 7 al 10. Aquí, el km 1 como mucho a 3:52.",
- "Más de 6.000 corredores en una sola salida: entra pronto en tu cajón y no gastes energía adelantando en el primer km.",
- "Recorrido nuevo, al revés del habitual: subida por la calle San Pablo, vuelta por dentro de la Plaza Mayor, giros y piedra. Si ha helado o llovido, cuidado con el suelo.",
- "Diciembre: frío. Calienta con ropa de abrigo y quítatela justo antes de entrar al cajón.",
- "No estrenes nada: ni zapatillas, ni desayuno, ni geles."
+ "Para la próxima: empieza a apretar en el km 8, no en el último. Te sobró gasolina para unos 20-30 segundos.",
+ "Lo que funcionó: salida controlada a 3:52. Repítelo en todas las carreras de asfalto.",
+ "Tras carreras exigentes te entran ganas de ir al baño: localiza el baño de meta antes de salir y prueba leche sin lactosa la mañana de carrera."
 ];
 var pre=[["09:00 · desayuno","Café con leche + 2 tostadas de pan blanco con queso fresco y miel + 1 plátano. Lo de siempre, nada nuevo.",0],
  ["11:00 · 1 h antes","Medio plátano y agua a sorbos.",0],
@@ -77,9 +81,11 @@ window.registerRace({
   {desde:"2026-12-24T14:00",hasta:"2026-12-26T00:00",t:"Te queda un día para el dorsal: sábado 26, de 10:00 a 14:00 y de 17:00 a 20:00.",x:DORSAL},
   {desde:"2026-12-26T00:00",hasta:"2026-12-26T20:00",t:"Último día para el dorsal: hoy de 10:00 a 14:00 y de 17:00 a 20:00.",x:DORSAL}
  ],
- readout:"<b>La clave:</b> no salir rápido. Con miles de corredores, el primer km se va solo a 3:35 si te dejas llevar. Km 1 como mucho a 3:52, del 2 al 7 de crucero a 3:45-3:48 y desde el km 8 aprieta. Así llegas entero al final en vez de ir perdiendo como en la 10K de octubre.",
- objective:"~36:30",
- objectiveNote:"9,7 km a unos 3:46/km de media. Tu referencia: 38:04 al paso por el km 10 en la 10K de la Guardia Civil, saliendo demasiado rápido y en plena recuperación. El recorrido nuevo tiene cuestas y piedra: si te vas a 37:00, sigue siendo muy buena carrera.",
+ resultado:{tiempo:"36:01",puesto:"192º",km:"9,7",notas:"Tiempo oficial (el reloj marcó 35:54 en 9,57 km de GPS). Salida controlada a 3:52 y segunda mitad más rápida que la primera. Final a 3:27: se podía apretar antes."},
+ planReadout:"<b>La clave:</b> no salir rápido. Con miles de corredores, el primer km se va solo a 3:35 si te dejas llevar. Km 1 como mucho a 3:52, del 2 al 7 de crucero a 3:45-3:48 y desde el km 8 aprieta. Así llegas entero al final en vez de ir perdiendo como en la 10K de octubre.",
+ readout:"<b>Resumen:</b> <b>36:01</b> oficiales en 9,7 km (3:43/km de media), por debajo del objetivo de 36:30. Tu carrera más inteligente: <b>de menos a más</b>. Los 5 primeros km a unos 3:49 de media y el resto a unos 3:41, justo lo que te faltó en la 10K de octubre. Se perdieron unos segundos en el km 2 (3:56, atasco) y en el 8 (3:47), y el final a 3:27 dice que te sobraba gasolina: apretando desde el km 8 rondarías los 35:35. Con este nivel, una 10K por debajo de 37:00 es realista.",
+ objective:"36:01 &middot; 192º",
+ objectiveNote:"Tiempo oficial en 9,7 km, a 3:43/km. Tu reloj marcó 35:54 en 9,57 km. El objetivo era ~36:30: lo bajaste 29 segundos. Puesto 192º.",
  terrainNote:"Salida y meta en el paseo de San Antonio. Por Canalejas y Rector Esperabé, subida por San Pablo, Rúa Mayor, catedrales y Tentenecio, vuelta por dentro de la Plaza Mayor y calle Toro. No hay perfil ni GPX oficial: la línea plana de arriba es solo un dibujo.",
  jumps:[["Salida",0],["Km 5",5],["Km 8",8],["Meta",9.7]],
  days:days, zones:zones, segs:segs, warns:warns,

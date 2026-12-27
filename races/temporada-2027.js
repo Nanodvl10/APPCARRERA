@@ -4,7 +4,7 @@
 window.TEMPORADA=[
  {id:"cross-avila-2027",d:"2027-01-17",n:"Cross Ciudad de Ávila",l:"Ávila · parque El Soto",t:"C",km:"8",hora:"11:00",
   precio:"10 € hasta el 31 dic; 15 € después",hitos:[["2026-12-31","Último día a 10 €"],["2027-01-13","Cierra la inscripción"]],
-  nota:"Circuito de tierra y hierba, casi llano. Tres semanas después de la San Silvestre: buen estreno del año.",web:"https://orycronsport.com/competiciones/52169"},
+  nota:"Circuito de tierra y hierba, casi llano. Tres semanas después de la San Silvestre: buen estreno del año.",web:"https://orycronsport.com/competiciones/52169",ficha:"cross-avila-2027"},
  {id:"burrutrail-2027",d:"2027-02-20",n:"Burrutrail",l:"Villarino de los Aires · Arribes",t:"T",km:"22",dp:"1.200",alt:"También 13 km y +800 m",hora:"10:00",
   precio:"22 km: 32 €, desde el 18 ene 40 €. 13 km: 23 €, luego 30 €",hitos:[["2027-01-17","Último día al precio barato"],["2027-02-14","Cierra la inscripción"]],
   nota:"La primera grande de trail del año. Cupo de 350 corredores entre las dos distancias: no lo dejes para el final.",web:"https://inscripciones.runvasport.es/inscripcion/burrutrail-2027/"},

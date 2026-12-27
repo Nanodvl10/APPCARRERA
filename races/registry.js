@@ -4,5 +4,6 @@ window.RACE_FILES = [
   "recuperacion-post-corral.js",
   "10k-guardia-civil-2026.js",
   "san-silvestre-salmantina-2026.js",
+  "cross-avila-2027.js",
   "temporada-2027.js"
 ];
